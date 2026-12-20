@@ -1,0 +1,18 @@
+{
+  "status": "resolved",
+  "issue": "MLX server requests used the repository name instead of the default_model alias, causing the CLI-selected LoRA adapter to be bypassed.",
+  "detectedBy": "All base and LoRA development outputs were byte-identical while direct validation probes showed a strong adapter effect.",
+  "affectedResultsPolicy": "All MLX server LoRA outputs generated before the routing fix are invalid for model comparison and retained only as technical audit artifacts.",
+  "unaffected": [
+    "training logs",
+    "validation losses",
+    "selected adapter files",
+    "direct mlx_lm.generate validation probes",
+    "base-model server results"
+  ],
+  "fix": {
+    "requestModel": "default_model",
+    "source": "Tools/LocalModels/run_mlx_qwen_benchmark.py",
+    "verification": "Corrected LoRA smoke outputs differ from base outputs for Qwen, Gemma and Llama."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "selectedStep": 50,
+  "selectedCheckpoint": "Evaluation/adapters/qwen3-1.7b-lora-v4/0000050_adapters.safetensors",
+  "selectionReason": "Validation loss reached 0.012 at step 50 and did not improve at step 60; the earlier checkpoint was selected to reduce overfitting risk.",
+  "validationLoss": {
+    "step1": 0.985,
+    "step10": 0.439,
+    "step20": 0.159,
+    "step30": 0.049,
+    "step40": 0.028,
+    "step50": 0.012,
+    "step60": 0.012
+  }
+}

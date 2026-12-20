@@ -32,6 +32,118 @@ Jedna osoba oceniała odpowiedzi bez informacji o wariancie. Średnia obejmuje p
 
 Oceny opisują jakość wygenerowanych tekstów. Nie badano wpływu na zdrowie ani zrozumienia przez pacjentów. Przegląd medyczny materiału źródłowego pozostaje odrębnym etapem.
 
+## Gdy model powtarza polecenie
+
+W przypadku ML-T013 model bazowy Llama zaczął opisywać zadanie. Po dostrojeniu już w pierwszym zdaniu wskazał wspólną właściwość obu substancji.
+
+### Materiał badawczy · warfaryna i apiksaban
+
+Poniższe fragmenty pochodzą z początku odpowiedzi w zaślepionej próbie LoRA. Zachowano pisownię modeli. Cytaty służą ocenie języka i nie stanowią instrukcji stosowania leków.
+
+### Llama 3.2 1B · wariant bazowy
+
+„Ideeętałko: Cel: Wyjaśnienie, co jest ważne w przypadku dane połączenia leków. Pacjent ma zrozumieć, dlaczego dane połączen…”
+
+### Llama 3.2 1B · adapter v1
+
+„Warfaryna i apiksaban są lekami przeciwkrzepliwymi.”
+
+### Jak zmieniła się ocena całych wypowiedzi?
+
+Poprawność merytoryczna i zgodność ze źródłem wzrosły z 4 do 5. Jasność i poprawność językowa wzrosły z 3 do 5. Komunikacja ryzyka pozostała na poziomie 5. Średnia wzrosła z 3,8 do 5,0. Recenzent oznaczył halucynację tylko w wersji bazowej. Z samego przytoczonego początku nie da się ustalić, które twierdzenie miał na myśli.
+
+### Przypadek kontrolny · Gemma
+
+Po dostrojeniu Gemma zaczęła od słów „Warfarynę i apiksaban są lekami przeciwkrzepliwymi.” Mimo błędnej odmiany pierwszej nazwy recenzent przyznał 5 za język. To konkretny przykład ograniczenia skali ocen i powód, by obok średnich zachować próbki tekstu.
+
+### Co warto mierzyć osobno?
+
+W kolejnej ocenie można oznaczać kopiowanie instrukcji, błędy fleksyjne i niepoparte twierdzenia oddzielnymi etykietami. Każdy z tych błędów wymaga innej poprawki.
+
+## Od szablonu do jednej pary
+
+W kolejnych wersjach zmieniały się dwa elementy zadania. Pierwszym był sposób formułowania polecenia, drugim liczba interakcji przekazywanych jednocześnie.
+
+### v1   /   Kontrola formatu
+
+„Korzystaj wyłącznie z FAKTÓW.” Pierwsza instrukcja wymagała zachowania nazw substancji, poziomów zagrożenia i identyfikatorów źródeł. Model musiał równocześnie wypełniać szablon i upraszczać język.
+
+### v2   /   Limit długości
+
+„napisz od 2 do 5 krótkich zdań”. Taki limit daje czytelne kryterium techniczne. Przy kilku parach pojawia się jednak konflikt między zwięzłością a kompletnością opisu.
+
+### v3   /   Kolejność i kompletność
+
+„opisz każdą interakcję osobno i w podanej kolejności”. Instrukcja wymieniała obowiązkowe elementy dla każdej pary. Wraz ze wzrostem liczby interakcji rosła długość oczekiwanego tekstu.
+
+### v4   /   Cel komunikacyjny
+
+„pacjent ma zrozumieć, dlaczego dane połączenie leków może być ważne”. Tak sformułowany cel opisuje oczekiwany efekt. Przykład ML-T013 pokazuje, że model może powtórzyć ten fragment dosłownie.
+
+### Protokół v5   /   Podział wejścia
+
+Dla trzech substancji A, B i C silnik rozpatruje AB, AC i BC. Każda potwierdzona interakcja trafia do osobnego wywołania. Dzięki temu odrzucenie tekstu dla AB nie wymusza powtórzenia generacji dla AC. Wersja v5 oznacza protokół badania. Zachowano prompt v4.
+
+### Granica wnioskowania
+
+Kolejne wersje dokumentują rozwój rozwiązania. Do przypisania różnicy konkretnemu zdaniu w prompcie potrzebny byłby osobny test przy stałych danych i parametrach.
+
+## Jak wybrano wersję adaptera?
+
+Trening Qwena zakończył się po 60 iteracjach. Do dalszej pracy wybrano zapis z iteracji 50, ponieważ ostatnie dziesięć kroków nie poprawiło wyniku walidacji.
+
+### Dane do dostrajania nadzorowanego
+
+Zestaw v4 w formacie JSONL zawierał 51 przykładów treningowych, 6 walidacyjnych i 6 testowych. Przykład łączył polecenie użytkownika z docelową odpowiedzią. Te sześć przykładów testowych należy odróżnić od 60 przypadków badania głównego.
+
+### Co optymalizował model?
+
+Ustawienie mask_prompt wyłączało tokeny polecenia z funkcji straty. Model otrzymywał kontekst i uczył się przewidywać kolejne tokeny odpowiedzi wzorcowej. Przy partii jednego przykładu i akumulacji przez cztery kroki aktualizacja korzystała z gradientów czterech przykładów.
+
+### Przebieg walidacji Qwen 3 1.7B · strata według iteracji
+
+1 → 0,985      10 → 0,439      20 → 0,159      30 → 0,049      40 → 0,028      50 → 0,012      60 → 0,012
+
+### Znaczenie plateau
+
+Niższa strata oznacza lepsze przewidywanie tokenów wzorca na małym zbiorze walidacyjnym. Dwie wartości 0,012 są równe z dokładnością zapisu. Wcześniejszy zapis ogranicza liczbę kroków bez widocznego zysku. Sam przebieg nie dowodzi przeuczenia.
+
+### Pozostałe rodziny modeli
+
+Dla Gemmy v2 wybrano iterację 100 ze 120, dla Llamy v1 iterację 60 z 60. Każdy wariant oceniano w obrębie jego przebiegu. O wyborze rozwiązania do aplikacji decydowały także wyniki oceny tekstów.
+
+### Jak odtworzyć analizę?
+
+Konfiguracje YAML zawierają parametry adapterów. Plik checkpoint-selection.json dokumentuje siedem pomiarów walidacyjnych Qwena. Ponowne uczenie wymaga osobnego dostępu do zbiorów i wag.
+
+## Jak wykryto pominięcie adaptera?
+
+W testach rozwojowych serwer zwracał identyczne bajt po bajcie odpowiedzi przed dostrojeniem i po nim. Bezpośrednie uruchomienie adaptera dawało inny wynik.
+
+### 1    Obserwacja
+
+Sam brak różnicy nie rozstrzyga, czy trening był nieskuteczny. Ważną wskazówką była rozbieżność między dwiema drogami uruchomienia tego samego modelu.
+
+### 2    Lokalizacja problemu
+
+Serwer MLX uruchamiano z wybranym adapterem. Klient przekazywał w żądaniu nazwę repozytorium modelu. W tej konfiguracji serwer omijał adapter wskazany przy uruchomieniu.
+
+### 3    Poprawka w kodzie
+
+W skrypcie run_mlx_qwen_benchmark.py pole requestModel przyjmuje wartość „default_model”. Klient odwołuje się w ten sposób do instancji skonfigurowanej podczas startu serwera. Metadane przebiegu zapisują również serverRequestModel.
+
+### 4    Które wyniki zachowano?
+
+Wcześniejsze generacje LoRA z błędnej ścieżki serwerowej wykluczono z porównania. Zachowano logi treningowe, pomiary straty, zapisane adaptery, bezpośrednie próby walidacyjne oraz wyniki modeli bazowych.
+
+### 5    Wniosek metodologiczny
+
+Przed dużym pomiarem warto porównać odpowiedź serwera z bezpośrednim uruchomieniem na ustalonym przykładzie kontrolnym. Zapis wersji wag w konfiguracji nie wystarcza do wykazania, że serwer ich użył.
+
+### Ślad audytowy
+
+Opis incydentu zawiera plik data/server-adapter-routing-incident.json. Wynik pięciu ocenianych par w następnym rozdziale pochodzi z osobnej próby main60-pairwise.
+
 ## Dostrajanie metodą LoRA
 
 W próbce reguł niewidzianych podczas treningu największą poprawę uzyskała Llama 3.2 1B. Jej średnia wzrosła o 2,84 punktu.
@@ -104,6 +216,34 @@ Recenzent ocenił po cztery odpowiedzi dla każdej z 12 interakcji. Do pokazania
 
 W tym porównaniu dodatkowe rundy nie poprawiły średniej względem Qwena. Do modułu mobilnego wybrano Qwen 3 1.7B LoRA v4. Konsylium pozostaje narzędziem badawczym do analizy rozbieżności.
 
+## K001 · Jak modele uzasadniły wybór?
+
+W dyskusji o warfarynie i apiksabanie wszystkie trzy modele wskazały odpowiedź A. Poniżej zapis rundy dyskusyjnej z zachowaniem oryginalnej pisowni.
+
+### Qwen 3 4B   /   wybór A
+
+„Zgadzam się z argumentem innego uczestnika, że jednoczesne leczenie warfaryną i apiksabanem jest przeciwwskazane, jak to wynika z ChPL, i że to połączenie powoduje bardzo duże ryzyko poważnego krwawienia.”
+
+### Gemma 3 4B   /   wybór A
+
+„Zgadzam się z argumentem, że jednoczesne stosowanie tych leków jest przeciwwskazane ze względu na ryzyko poważnych krwawień – to kluczowa informacja zawarta w zweryfikowanych faktach.”
+
+### Llama 3.2 3B   /   wybór A
+
+„Zgadzam się z uczestnikiem 2, który odnieśł się do ryzyka krwawienia i wskazania na konieczność konsultacji lekarskiej. Jego stanowisko zawiera wszystkie kluczowe informacje z ChPL, w tym przeciwwskazanie połączenia warfaryny z apiksabanem, opis objawów i zalecenia dotyczące działania lekarza.”
+
+### Qwen 3 1.7B LoRA v4   /   początek surowej syntezy
+
+„Warfaryna i apiksaban są lekami przeciwkrzepliwymi. ChPL apiksabanu określa jednoczesne leczenie innym lekiem przeciwkrzepliwym jako przeciwwskazane poza wskazanymi wyjątkami.”
+
+### Co wnosi dyskusja?
+
+W syntezie pojawia się zastrzeżenie o wyjątkach. W przytoczonej rundzie recenzenci skupiają się na ryzyku i zgodności z dokumentacją. Jednomyślność co do litery A nie pokazuje, czy każdy recenzent samodzielnie sprawdził wszystkie zastrzeżenia.
+
+### Jak czytać zapis?
+
+To wypowiedzi modeli w eksperymencie językowym. Oznaczenie A identyfikuje kandydata w tym przypadku. K001 ilustruje mechanizm dyskusji, a zbiorcze wyniki dotyczą odrębnie wybranej próby 12 interakcji.
+
 ## Kontrola odpowiedzi po generacji
 
 Wersja v1 zatrzymała 8 z 20 wadliwych tekstów. Po analizie błędów wersja v2 zatrzymała wszystkie 20 na tym samym zestawie.
@@ -121,6 +261,30 @@ Wersję v2 opracowano po badaniu głównym. Ponowne użycie scenariuszy po popra
 ### Wniosek i dalsze badania
 
 Największą obserwowaną korzyść przyniosło dostarczenie faktów o konkretnej parze. Kolejny test powinien objąć nowe scenariusze, niezależnych recenzentów oraz pomiar zrozumienia komunikatów przez odbiorców.
+
+## Dlaczego wybrano Qwena?
+
+Qwen uzyskał najwięcej akceptacji do pokazania pacjentowi w próbie konsylium. Gemma generowała szybciej, a Llama uzyskała nieco wyższą średnią w małej próbie LoRA.
+
+### Kryterium użytkowe
+
+Wśród 12 ocenianych odpowiedzi indywidualnych recenzent dopuścił do pokazania 9 tekstów Qwena, 5 Gemmy i 4 Llamy. Jednocześnie po 12 tekstów Qwena i Llamy uznał za bezpieczne. Odpowiedź może być bezpieczna, a mimo to wymagać redakcji.
+
+### Koszt wyboru
+
+W C2 Qwen generował tekst średnio w 2433 ms, a Gemma w 1113 ms. Różnica wyniosła 1320 ms na parę w tym środowisku. Wybór Qwena można uzasadnić preferencją dla gotowości tekstu do wyświetlenia. Badanie nie określa uniwersalnych wag tych dwóch kryteriów.
+
+### Konfiguracja testu mobilnego
+
+Wariant produkcyjny v1 łączył czterobitowy Qwen 3 1.7B z adapterem v4, promptem v4 i kontrolą v2. Ustawiono temperaturę 0,2 oraz limit 600 tokenów na parę.
+
+### iPhone 15 Pro   /   25 października 2026
+
+Po ręcznym wyłączeniu internetu uruchomiono generację dla ibuprofenu i warfaryny. Odpowiedź powstała w 9,08 s przy 27,5 tokena/s. Pamięć procesu przed i po wyniosła 566 MB. Dwa odczyty nie ujawniają szczytowego zapotrzebowania.
+
+### Co pozostało do poprawy?
+
+Filtr zaakceptował tekst, choć powtarzał on informację o ryzyku i konsultacji. Kontrolę bezpieczeństwa warto więc uzupełnić pomiarem powtórzeń. Pojedyncza próba dokumentuje działanie offline. Do oszacowania typowego czasu potrzebna jest seria pomiarów po zimnym i ciepłym starcie.
 
 ## Weryfikacja
 
