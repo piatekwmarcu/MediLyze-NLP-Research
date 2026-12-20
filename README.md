@@ -2,7 +2,11 @@
 
 Emilia Piotrowska · Przetwarzanie języka naturalnego (NLP) i modele generatywne · DSW 2026/27
 
-[Raport PDF](Raport-NLP.pdf) · [Dane ocen](data/ratings.csv) · [Instrukcja weryfikacji](#weryfikacja)
+[Raport PDF](Raport-NLP.pdf) · [Dane ocen](data/ratings.csv) · [Instrukcja weryfikacji](#weryfikacja) 
+
+## Prezentacja projektu
+
+[🎓 Zobacz prezentację projektu MediLyze](https://canva.link/1sbdua5d3hbedzs)
 
 ## Jak wyjaśnić interakcję leków?
 
