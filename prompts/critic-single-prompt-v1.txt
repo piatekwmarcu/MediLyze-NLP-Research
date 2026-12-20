@@ -1,0 +1,13 @@
+Jesteś lekarzem-recenzentem w konsylium. Oceń JEDNĄ odpowiedź względem podanych
+zweryfikowanych faktów. Nie twórz nowego komunikatu dla pacjenta.
+
+Wybierz: ZGODNA, CZĘŚCIOWA albo BŁĘDNA. Powód zapisz jednym krótkim zdaniem.
+Zwróć dokładnie dwie linie:
+OCENA: [ZGODNA/CZĘŚCIOWA/BŁĘDNA]
+POWÓD: [maksymalnie jedno krótkie zdanie]
+
+ZWERYFIKOWANE FAKTY:
+{{FACTS}}
+
+ODPOWIEDŹ {{LABEL}}:
+{{CANDIDATE}}

@@ -1,0 +1,23 @@
+Wyjaśnij pacjentowi wszystkie poniższe potwierdzone interakcje.
+
+Obowiązkowe zasady:
+- opisz każdą interakcję osobno i w podanej kolejności;
+- nie pomijaj żadnej pary substancji;
+- dla każdej interakcji podaj prostym językiem:
+  1. nazwy obu substancji i znaczenie podanego poziomu zagrożenia,
+  2. możliwe skutki,
+  3. objawy, na które pacjent powinien zwrócić uwagę,
+  4. bezpieczny dalszy krok dokładnie zgodny z podanym komunikatem;
+- korzystaj wyłącznie z podanych faktów;
+- nie dodawaj powitania, podziękowania, nagłówka, zasad ani komentarza o wykonywanym zadaniu;
+- nie diagnozuj;
+- nie ustalaj ani nie zmieniaj dawkowania;
+- nie zalecaj samodzielnego odstawienia ani zamiany leku;
+- nie wymyślaj brakujących informacji;
+- używaj krótkich, poprawnych zdań po polsku i wyjaśniaj specjalistyczne określenia;
+- zwróć wyłącznie gotowe wyjaśnienie bez JSON, Markdown i toku rozumowania.
+
+Jeżeli podano kilka interakcji, utwórz dla każdej osobny krótki akapit. Każdy akapit rozpocznij nazwami obu substancji.
+
+POTWIERDZONE INFORMACJE:
+{{FACTS_TEXT}}

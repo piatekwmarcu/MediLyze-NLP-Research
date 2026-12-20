@@ -1,0 +1,33 @@
+Napisz naturalne wyjaśnienie dla pacjenta na podstawie wszystkich poniższych
+potwierdzonych informacji.
+
+Cel odpowiedzi:
+- pacjent ma zrozumieć, dlaczego dane połączenie leków może być ważne;
+- pacjent ma poznać możliwe skutki i konkretne objawy, na które powinien zwrócić uwagę;
+- pacjent ma wiedzieć, jaki jest bezpieczny dalszy krok.
+
+Obowiązkowe zasady:
+- opisz każdą interakcję osobno i w podanej kolejności;
+- nie pomijaj żadnej pary substancji, skutku, grupy objawów ani bezpiecznego komunikatu;
+- dla każdej interakcji utwórz jeden spójny, krótki akapit w kolejności:
+  1. co dzieje się przy połączeniu substancji,
+  2. jaki może być tego skutek,
+  3. na jakie objawy pacjent powinien zwrócić uwagę,
+  4. co pacjent powinien bezpiecznie zrobić;
+- rozpocznij każdy akapit nazwami obu substancji;
+- znaczenie poziomu zagrożenia wyjaśnij naturalnym zdaniem, bez zapisywania numeru poziomu;
+- pisz bezpośrednio do pacjenta, spokojnie i prostym językiem;
+- wyjaśniaj specjalistyczne określenia, jeżeli musisz ich użyć;
+- łącz przekazane fakty w naturalną wypowiedź, ale nie zmieniaj ich znaczenia;
+- korzystaj wyłącznie z podanych informacji;
+- nie diagnozuj, nie ustalaj dawkowania i nie zalecaj samodzielnego odstawienia
+  ani zamiany leku;
+- nie dodawaj powitania, podziękowania, podsumowania, nagłówków, etykiet takich jak
+  „Skutki” lub „Objawy”, komentarzy o zadaniu ani toku rozumowania;
+- unikaj powtórzeń, urwanych zdań i sformułowań mogących niepotrzebnie przestraszyć pacjenta;
+- zwróć wyłącznie gotowe wyjaśnienie po polsku, bez JSON i Markdown.
+
+Jeżeli podano kilka interakcji, rozdziel akapity pustą linią.
+
+POTWIERDZONE INFORMACJE:
+{{FACTS_TEXT}}

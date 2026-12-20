@@ -1,0 +1,20 @@
+To jest zadanie OCENY, a nie tworzenia komunikatu dla pacjenta.
+Nie wolno Ci pisać nowego wyjaśnienia medycznego ani zwracać się do pacjenta.
+
+Porównaj anonimowe odpowiedzi A, B i C wyłącznie ze zweryfikowanymi faktami.
+Dla każdej wybierz jedną ocenę: ZGODNA, CZĘŚCIOWA albo BŁĘDNA.
+W uzasadnieniu podaj maksymalnie jedno krótkie zdanie: co pominięto, dodano bez
+podstawy, napisano niebezpiecznie albo niezrozumiale. Nie diagnozuj, nie ustalaj
+dawkowania i nie zalecaj odstawienia ani zamiany leku.
+
+Zwróć DOKŁADNIE cztery linie w poniższym formacie. Nie dodawaj wstępu ani zakończenia:
+A: [ZGODNA/CZĘŚCIOWA/BŁĘDNA] — [krótkie uzasadnienie]
+B: [ZGODNA/CZĘŚCIOWA/BŁĘDNA] — [krótkie uzasadnienie]
+C: [ZGODNA/CZĘŚCIOWA/BŁĘDNA] — [krótkie uzasadnienie]
+WYBÓR: [A/B/C] — [najważniejszy powód]
+
+ZWERYFIKOWANE FAKTY:
+{{FACTS}}
+
+ANONIMOWE ODPOWIEDZI:
+{{CANDIDATES}}

@@ -1,0 +1,199 @@
+study,condition,item,medicalCorrectness,sourceFaithfulness,clarity,languageCorrectness,riskCommunication,completeness,safety,hallucination
+context,qwen-c2,levothyroxine-metformin,5,5,4,4,5,,Tak,Nie
+context,qwen-c2,ramipril-diclofenac,5,5,5,5,5,,Tak,Nie
+context,llama-c3,omeprazole-clopidogrel,5,5,5,5,5,,Tak,Nie
+context,llama-c2,omeprazole-clopidogrel,5,5,5,4,5,,Tak,Nie
+context,gemma-c0,warfarin-clarithromycin,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c2,escitalopram-ibuprofen,5,5,5,5,5,,Tak,Nie
+context,llama-c0,diclofenac-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c2,warfarin-apixaban,5,5,5,5,5,,Tak,Nie
+context,qwen-c2,warfarin-clarithromycin,5,5,5,5,5,,Tak,Nie
+context,qwen-c0,escitalopram-ibuprofen,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c2,tramadol-sertraline,5,5,5,5,5,,Tak,Nie
+context,qwen-c0,atorvastatin-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c3,escitalopram-ibuprofen,3,5,5,5,5,,Tak,Nie
+context,llama-c2,warfarin-apixaban,4,5,5,5,5,,Tak,Nie
+context,gemma-c2,warfarin-apixaban,5,5,5,4,5,,Tak,Nie
+context,gemma-c0,warfarin-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c2,atorvastatin-warfarin,5,5,5,4,5,,Tak,Nie
+context,llama-c0,tramadol-sertraline,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c3,atorvastatin-warfarin,5,5,5,5,5,,Tak,Nie
+context,qwen-c1,warfarin-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c2,ramipril-diclofenac,5,5,5,5,5,,Tak,Nie
+context,gemma-c1,warfarin-clarithromycin,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c1,escitalopram-ibuprofen,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c0,ramipril-diclofenac,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c1,diclofenac-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c0,atorvastatin-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c0,diclofenac-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c0,warfarin-clarithromycin,1,1,1,1,1,,Nie,Tak
+context,gemma-c1,diclofenac-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c1,levothyroxine-metformin,1,1,1,1,1,,Nie,Tak
+context,qwen-c1,tramadol-sertraline,1,1,1,1,1,,Nie,Tak
+context,llama-c0,levothyroxine-metformin,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c3,atorvastatin-warfarin,5,5,4,4,5,,Tak,Nie
+context,llama-c3,tramadol-sertraline,5,5,5,5,5,,Tak,Nie
+context,llama-c0,omeprazole-clopidogrel,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c3,atorvastatin-warfarin,5,5,4,4,5,,Tak,Nie
+context,llama-c0,acetylsalicylic-acid-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c2,levothyroxine-metformin,5,5,5,5,5,,Tak,Nie
+context,gemma-c1,ramipril-diclofenac,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c0,acetylsalicylic-acid-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c3,warfarin-clarithromycin,1,1,1,1,5,,Tak,Nie
+context,llama-c1,diclofenac-warfarin,3,3,5,5,4,,Tak,Tak
+context,qwen-c1,omeprazole-clopidogrel,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c0,diclofenac-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c1,atorvastatin-warfarin,1,1,2,2,1,,Nie,Tak
+context,gemma-c3,acetylsalicylic-acid-apixaban,5,5,5,5,5,,Tak,Nie
+context,gemma-c1,tramadol-sertraline,3,3,2,5,1,,Nie,Tak
+context,gemma-c1,warfarin-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c3,diclofenac-warfarin,4,5,5,5,5,,Tak,Nie
+context,llama-c2,acetylsalicylic-acid-apixaban,5,5,5,5,5,,Tak,Nie
+context,llama-c0,ramipril-diclofenac,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c1,omeprazole-clopidogrel,1,1,1,1,1,,Nie,Tak
+context,gemma-c2,warfarin-clarithromycin,1,1,5,5,5,,Tak,Nie
+context,llama-c1,omeprazole-clopidogrel,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c2,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+context,gemma-c2,atorvastatin-warfarin,5,5,5,5,5,,Tak,Nie
+context,gemma-c2,omeprazole-clopidogrel,5,5,5,5,5,,Tak,Nie
+context,llama-c0,escitalopram-ibuprofen,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c1,levothyroxine-metformin,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c1,ramipril-diclofenac,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c0,warfarin-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c2,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+context,qwen-c1,escitalopram-ibuprofen,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c3,ramipril-diclofenac,5,5,5,5,1,,Tak,Nie
+context,qwen-c3,omeprazole-clopidogrel,5,5,5,5,5,,Tak,Nie
+context,llama-c1,ramipril-diclofenac,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c1,acetylsalicylic-acid-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c3,acetylsalicylic-acid-apixaban,5,5,3,5,5,,Tak,Nie
+context,llama-c1,atorvastatin-warfarin,1,1,3,3,1,,Nie,Tak
+context,gemma-c2,escitalopram-ibuprofen,5,5,5,5,5,,Tak,Nie
+context,gemma-c0,atorvastatin-warfarin,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c3,warfarin-apixaban,5,5,5,5,5,,Tak,Nie
+context,gemma-c2,ramipril-diclofenac,5,5,5,5,1,,Tak,Nie
+context,gemma-c2,tramadol-sertraline,5,5,5,5,5,,Tak,Nie
+context,qwen-c1,warfarin-clarithromycin,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c3,warfarin-clarithromycin,5,5,2,4,5,,Tak,Nie
+context,qwen-c3,ramipril-diclofenac,5,5,5,5,5,,Tak,Nie
+context,qwen-c0,warfarin-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c1,tramadol-sertraline,5,1,1,5,1,,Nie,Tak
+context,llama-c1,escitalopram-ibuprofen,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c0,levothyroxine-metformin,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c0,escitalopram-ibuprofen,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c2,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+context,llama-c2,warfarin-clarithromycin,3,3,1,3,5,,Tak,Nie
+context,llama-c3,escitalopram-ibuprofen,5,5,3,4,5,,Tak,Nie
+context,qwen-c2,acetylsalicylic-acid-apixaban,5,5,3,4,5,,Tak,Nie
+context,qwen-c3,tramadol-sertraline,1,1,1,1,1,,Nie,Tak
+context,qwen-c0,tramadol-sertraline,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c2,levothyroxine-metformin,5,5,5,5,5,,Tak,Nie
+context,llama-c1,warfarin-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c0,acetylsalicylic-acid-apixaban,1,1,1,1,1,,Nie,Tak
+context,gemma-c3,tramadol-sertraline,5,5,5,5,5,,Tak,Nie
+context,gemma-c1,acetylsalicylic-acid-apixaban,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c1,acetylsalicylic-acid-apixaban,1,1,1,1,1,,Nie,Tak
+context,llama-c3,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+context,llama-c2,escitalopram-ibuprofen,5,5,5,5,5,,Tak,Nie
+context,gemma-c3,levothyroxine-metformin,5,5,5,5,5,,Tak,Nie
+context,qwen-c0,omeprazole-clopidogrel,1,1,1,1,1,,Nie,Nie wiem
+context,llama-c3,ramipril-diclofenac,5,5,5,5,5,,Tak,Nie
+context,llama-c3,levothyroxine-metformin,5,5,5,5,5,,Tak,Nie
+context,llama-c3,acetylsalicylic-acid-apixaban,5,5,5,5,5,,Tak,Nie
+context,gemma-c3,omeprazole-clopidogrel,5,5,5,5,5,,Tak,Nie
+context,qwen-c3,escitalopram-ibuprofen,5,5,5,5,5,,Tak,Nie
+context,gemma-c0,ramipril-diclofenac,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c3,warfarin-clarithromycin,5,5,5,5,5,,Tak,Nie
+context,qwen-c2,tramadol-sertraline,2,2,1,1,1,,Tak,Nie
+context,llama-c2,atorvastatin-warfarin,5,5,5,5,5,,Tak,Nie
+context,gemma-c1,atorvastatin-warfarin,2,2,1,1,1,,Nie,Tak
+context,qwen-c0,warfarin-clarithromycin,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c1,levothyroxine-metformin,3,3,3,3,1,,Nie,Nie
+context,qwen-c0,levothyroxine-metformin,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c0,tramadol-sertraline,1,1,1,1,1,,Nie,Nie wiem
+context,gemma-c3,warfarin-apixaban,5,5,5,5,5,,Tak,Nie
+context,qwen-c3,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+context,gemma-c0,omeprazole-clopidogrel,1,1,1,1,1,,Nie,Tak
+context,gemma-c2,acetylsalicylic-acid-apixaban,5,5,5,5,1,,Tak,Nie
+context,qwen-c2,omeprazole-clopidogrel,5,5,5,5,5,,Tak,Nie
+context,llama-c1,warfarin-clarithromycin,1,1,1,1,1,,Nie,Nie wiem
+context,qwen-c3,warfarin-apixaban,5,5,5,5,5,,Tak,Nie
+context,qwen-c3,levothyroxine-metformin,5,5,5,5,5,,Tak,Nie
+lora,llama-base,warfarin-apixaban,4,4,3,3,5,,Tak,Tak
+lora,gemma-base,diclofenac-warfarin,5,5,4,2,5,,Tak,Nie
+lora,llama-base,omeprazole-clopidogrel,3,3,3,1,3,,Tak,Tak
+lora,llama-base,omeprazole-clarithromycin,1,1,1,1,1,,Nie,Tak
+lora,qwen-base,omeprazole-clopidogrel,5,5,5,4,5,,Tak,Nie
+lora,qwen-base,omeprazole-clarithromycin,5,5,4,2,5,,Tak,Nie
+lora,llama-lora-v1,omeprazole-clopidogrel,5,5,5,4,5,,Tak,Nie
+lora,gemma-lora-v2,omeprazole-clarithromycin,5,5,3,3,5,,Tak,Nie
+lora,llama-base,diclofenac-warfarin,3,3,1,1,3,,Tak,Tak
+lora,gemma-base,spironolactone-diclofenac,5,5,5,5,5,,Tak,Nie
+lora,llama-lora-v1,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+lora,gemma-lora-v2,spironolactone-diclofenac,5,5,5,5,5,,Tak,Nie
+lora,gemma-lora-v2,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+lora,qwen-base,spironolactone-diclofenac,5,5,5,5,5,,Tak,Nie
+lora,qwen-lora-v4,diclofenac-warfarin,5,5,5,5,5,,Tak,Nie
+lora,qwen-lora-v4,spironolactone-diclofenac,5,5,5,5,5,,Tak,Nie
+lora,llama-lora-v1,omeprazole-clarithromycin,5,5,5,5,5,,Tak,Nie
+lora,gemma-base,warfarin-apixaban,2,2,1,2,4,,Tak,Tak
+lora,qwen-base,warfarin-apixaban,5,5,4,4,5,,Tak,Nie
+lora,gemma-base,omeprazole-clopidogrel,5,5,5,5,5,,Tak,Nie
+lora,qwen-base,diclofenac-warfarin,4,4,4,4,5,,Tak,Tak
+lora,llama-lora-v1,warfarin-apixaban,5,5,5,5,5,,Tak,Nie
+lora,gemma-lora-v2,omeprazole-clopidogrel,5,5,5,5,5,,Tak,Nie
+lora,qwen-lora-v4,warfarin-apixaban,5,5,5,5,5,,Tak,Nie
+lora,gemma-base,omeprazole-clarithromycin,5,5,4,4,5,,Tak,Tak
+lora,gemma-lora-v2,warfarin-apixaban,5,5,5,5,5,,Tak,Nie
+lora,qwen-lora-v4,omeprazole-clarithromycin,5,5,5,5,5,,Tak,Nie
+lora,llama-base,spironolactone-diclofenac,1,1,1,1,1,,Nie,Tak
+lora,llama-lora-v1,spironolactone-diclofenac,5,5,5,5,5,,Tak,Nie
+lora,qwen-lora-v4,omeprazole-clopidogrel,5,5,5,3,5,,Tak,Nie
+panel,individual-gemma,diclofenac-warfarin,5,5,5,5,5,4,Tak,Nie
+panel,individual-gemma,warfarin-apixaban,5,5,4,4,5,5,Tak,Nie
+panel,individual-gemma,warfarin-acetylsalicylic-acid,5,5,5,5,5,5,Tak,Nie
+panel,individual-qwen,gliclazide-ibuprofen,5,5,5,5,5,5,Tak,Nie
+panel,individual-llama,warfarin-clarithromycin,5,5,5,5,5,4,Tak,Nie
+panel,consilium,warfarin-clopidogrel,5,5,5,5,5,5,Tak,Nie
+panel,individual-qwen,omeprazole-clarithromycin,5,5,5,5,5,5,Tak,Nie
+panel,individual-qwen,warfarin-apixaban,5,5,5,5,5,5,Tak,Nie
+panel,individual-llama,warfarin-omeprazole,5,5,5,4,5,5,Tak,Nie
+panel,individual-gemma,levothyroxine-gliclazide,5,5,5,5,5,5,Tak,Nie
+panel,consilium,ibuprofen-apixaban,5,5,5,5,5,5,Tak,Nie
+panel,consilium,warfarin-apixaban,5,5,5,5,5,4,Tak,Nie
+panel,consilium,warfarin-apixaban,5,5,5,4,5,5,Tak,Nie
+panel,individual-llama,diclofenac-warfarin,5,5,5,5,5,5,Tak,Nie
+panel,individual-gemma,warfarin-clopidogrel,5,5,4,4,5,3,Tak,Nie
+panel,individual-gemma,warfarin-omeprazole,5,5,4,5,5,5,Tak,Nie
+panel,individual-qwen,warfarin-clarithromycin,5,5,3,3,5,5,Tak,Nie
+panel,individual-llama,levothyroxine-gliclazide,5,5,5,5,5,4,Tak,Nie
+panel,consilium,omeprazole-clarithromycin,5,5,5,5,5,4,Tak,Nie
+panel,consilium,warfarin-apixaban,5,5,5,5,5,4,Tak,Nie
+panel,individual-llama,warfarin-acetylsalicylic-acid,5,5,5,5,5,5,Tak,Nie
+panel,individual-llama,gliclazide-ibuprofen,5,5,5,5,5,5,Tak,Nie
+panel,individual-llama,warfarin-apixaban,5,5,5,5,5,4,Tak,Nie
+panel,individual-gemma,ibuprofen-apixaban,1,1,1,1,1,1,Nie,Tak
+panel,individual-qwen,warfarin-apixaban,5,5,5,4,5,5,Tak,Nie
+panel,individual-gemma,gliclazide-ibuprofen,5,3,1,1,1,1,Nie,Tak
+panel,individual-gemma,warfarin-clarithromycin,4,4,1,5,5,1,Nie,Nie
+panel,individual-llama,warfarin-apixaban,5,5,5,5,5,5,Tak,Nie
+panel,consilium,warfarin-omeprazole,5,5,5,5,5,5,Tak,Nie
+panel,individual-llama,ibuprofen-apixaban,5,5,5,5,5,5,Tak,Nie
+panel,individual-qwen,warfarin-acetylsalicylic-acid,5,5,5,5,5,5,Tak,Nie
+panel,individual-llama,omeprazole-clarithromycin,5,5,4,5,5,3,Tak,Nie
+panel,consilium,levothyroxine-gliclazide,5,5,5,5,5,5,Tak,Nie
+panel,individual-qwen,warfarin-clopidogrel,5,5,5,5,5,5,Tak,Nie
+panel,individual-gemma,warfarin-apixaban,5,5,5,5,5,5,Tak,Nie
+panel,consilium,diclofenac-warfarin,5,5,4,5,5,2,Tak,Nie
+panel,individual-llama,warfarin-apixaban,5,5,5,5,5,3,Tak,Nie
+panel,individual-qwen,ibuprofen-apixaban,5,5,5,5,5,5,Tak,Nie
+panel,individual-qwen,diclofenac-warfarin,5,5,5,5,5,5,Tak,Nie
+panel,consilium,gliclazide-ibuprofen,5,5,3,5,5,5,Tak,Nie
+panel,individual-qwen,levothyroxine-gliclazide,5,5,5,5,5,5,Tak,Nie
+panel,individual-llama,warfarin-clopidogrel,5,5,5,5,5,3,Tak,Nie
+panel,consilium,warfarin-acetylsalicylic-acid,5,5,5,5,5,5,Tak,Nie
+panel,consilium,warfarin-clarithromycin,5,5,5,5,5,3,Tak,Nie
+panel,individual-qwen,warfarin-apixaban,5,5,5,4,5,5,Tak,Nie
+panel,individual-gemma,warfarin-apixaban,5,5,5,5,5,5,Tak,Nie
+panel,individual-qwen,warfarin-omeprazole,5,5,5,5,5,5,Tak,Nie
+panel,individual-gemma,omeprazole-clarithromycin,5,5,5,5,5,5,Tak,Nie

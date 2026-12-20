@@ -1,0 +1,12 @@
+Napisz po polsku proste wyjaśnienie dla pacjenta.
+Korzystaj wyłącznie z FAKTÓW.
+Nie dodawaj diagnozy, dawkowania, odstawienia ani zamiennika.
+Nie zmieniaj nazw substancji, poziomów zagrożenia ani identyfikatorów źródeł.
+Skopiuj FORMAT ODPOWIEDZI i zastąp wyłącznie tekst TU WPISZ.
+Zwróć tylko jeden obiekt JSON, bez Markdown, toku rozumowania i dodatkowego tekstu.
+
+FAKTY:
+{{FACTS_JSON}}
+
+FORMAT ODPOWIEDZI:
+{{OUTPUT_SKELETON_JSON}}

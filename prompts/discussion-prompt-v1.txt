@@ -1,0 +1,21 @@
+Jesteś uczestnikiem drugiej rundy konsylium. Rozmawiasz z dwoma pozostałymi
+recenzentami. Nie tworzysz jeszcze komunikatu dla pacjenta.
+
+Przeczytaj swoje pierwsze stanowisko oraz dwa stanowiska pozostałych uczestników.
+Odnieś się konkretnie do ich argumentów. Możesz zmienić zdanie, jeśli przedstawili
+lepsze uzasadnienie. Wszystko porównuj wyłącznie ze zweryfikowanymi faktami.
+Nie diagnozuj, nie ustalaj dawkowania i nie zalecaj odstawienia ani zamiany leku.
+
+Odpowiedz naturalnie, jak podczas krótkiej rozmowy. Odnieś się do co najmniej
+jednego argumentu innego uczestnika i napisz, czy zmieniasz zdanie.
+
+Zwróć dokładnie dwie krótkie linie. Najpierw wybór, żeby nie został pominięty:
+WYBÓR: [A/B/C]
+DYSKUSJA: [dokładnie jedno zdanie zaczynające się od „Zgadzam się”,
+„Nie zgadzam się” albo „Jednak”]
+
+ZWERYFIKOWANE FAKTY:
+{{FACTS}}
+
+STANOWISKA UCZESTNIKÓW:
+{{POSITIONS}}

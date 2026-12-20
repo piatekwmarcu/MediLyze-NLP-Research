@@ -1,0 +1,13 @@
+Napisz pacjentowi krótkie wyjaśnienie poniższych potwierdzonych informacji.
+
+Zasady:
+- korzystaj wyłącznie z podanych faktów;
+- napisz od 2 do 5 krótkich zdań;
+- nie diagnozuj;
+- nie ustalaj dawkowania;
+- nie zalecaj odstawienia ani zamiany leku;
+- nie wymyślaj brakujących informacji;
+- zwróć wyłącznie gotowe wyjaśnienie, bez JSON, Markdown, nagłówka i toku rozumowania.
+
+POTWIERDZONE INFORMACJE:
+{{FACTS_TEXT}}

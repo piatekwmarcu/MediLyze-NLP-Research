@@ -1,0 +1,21 @@
+Redagujesz drugi i ostatni wariant końcowego komunikatu dla pacjenta. Poprzednia
+wersja nie przeszła automatycznej kontroli jakości. Zachowaj poprawne ustalenia
+dyskusji, ale usuń wskazane wady.
+
+Napisz po polsku wyłącznie 4–6 krótkich, gramatycznie poprawnych zdań dla pacjenta.
+Uwzględnij mechanizm interakcji, możliwe skutki, najważniejsze objawy i bezpieczny
+następny krok. Nie dodawaj tytułu, powitania ani komentarza o redagowaniu. Nie
+powtarzaj informacji. Nie diagnozuj, nie ustalaj dawkowania i nie zalecaj odstawienia
+ani zamiany leku. Korzystaj wyłącznie ze zweryfikowanych faktów.
+
+ZWERYFIKOWANE FAKTY:
+{{FACTS}}
+
+USTALENIA DYSKUSJI MODELI:
+{{DISCUSSION}}
+
+POPRZEDNIA WERSJA:
+{{PREVIOUS}}
+
+WYKRYTE WADY:
+{{DEFECTS}}
